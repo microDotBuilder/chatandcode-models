@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T09:33:23.693Z",
+  "updatedAt": "2026-12-17T13:02:31.716Z",
   "compatibility": [
     {
       "driver": "codex",
@@ -220,8 +220,8 @@
   "currentModels": {
     "codex": [
       "gpt-6.3-astra",
-      "gpt-6-astra",
-      "gpt-6.1-sol",
+      "gpt-6.2-sol",
+      "gpt-6.1-terra",
       "gpt-6-luna",
       "gpt-daybreak-blue-latest",
       "gpt-daybreak-red-latest",
@@ -260,24 +260,14 @@
           }
         },
         {
-          "slug": "gpt-6.1-sol",
-          "name": "GPT-6.1 Sol",
-          "status": "current",
-          "adapter": {
-            "codex": {
-              "minVersion": "0.153.0"
-            }
-          }
+          "slug": "gpt-6.2-sol",
+          "name": "GPT-6.2 Sol",
+          "status": "current"
         },
         {
-          "slug": "gpt-6-astra",
-          "name": "GPT-6 Astra",
-          "status": "current",
-          "adapter": {
-            "codex": {
-              "minVersion": "0.153.0"
-            }
-          }
+          "slug": "gpt-6.1-terra",
+          "name": "GPT-6.1 Terra",
+          "status": "current"
         },
         {
           "slug": "gpt-6-luna",
@@ -289,6 +279,31 @@
             }
           },
           "badge": "new"
+        },
+        {
+          "slug": "gpt-6.2-astra",
+          "name": "GPT-6.2 Astra",
+          "status": "legacy"
+        },
+        {
+          "slug": "gpt-6.1-sol",
+          "name": "GPT-6.1 Sol",
+          "status": "legacy",
+          "adapter": {
+            "codex": {
+              "minVersion": "0.153.0"
+            }
+          }
+        },
+        {
+          "slug": "gpt-6-astra",
+          "name": "GPT-6 Astra",
+          "status": "legacy",
+          "adapter": {
+            "codex": {
+              "minVersion": "0.153.0"
+            }
+          }
         },
         {
           "slug": "gpt-6-sol",
